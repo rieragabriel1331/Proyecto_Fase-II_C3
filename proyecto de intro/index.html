@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Protón Café - Inicio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="overlay" class="overlay" onclick="toggleLogin()"></div>
+
+    <header class="navbar">
+        <div class="logo">Protón Café</div>
+        <button class="btn-login-nav" onclick="toggleLogin()">Login</button>
+    </header>
+
+    <div id="loginDrawer" class="drawer">
+        <div class="drawer-header">
+            <h2>Log In</h2>
+            <button class="btn-close" onclick="toggleLogin()">&times;</button>
+        </div>
+        
+        <form id="formLogin" class="drawer-content">
+            <div class="input-group">
+                <label>Usuario</label>
+                <input type="text" id="userInput" placeholder="Escribe tu usuario aquí" required>
+            </div>
+            <div class="input-group">
+                <label>Contraseña</label>
+                <input type="password" id="passInput" placeholder="********" required>
+            </div>
+            <button type="submit" class="btn-auth">Iniciar Sesión</button>
+            <p id="errorMsg" class="error-text"></p>
+        </form>
+    </div>
+
+    <main class="hero">
+        <div class="hero-info">
+            <h1 class="animar-entrada">¿Tienes ganas de un antojito?...</h1>
+            <p class="animar-entrada-retraso">¡Bienvenido a Protón Café! Escoge entre la variedad 
+                de productos que tenemos para que pases esos antojitos.</p>
+        </div>
+        <div class="hero-image">
+            <img src="Imagenes\portada.jpg" alt="Imagen de Protón Café">
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

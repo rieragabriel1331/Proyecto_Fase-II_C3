@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Protón Café - Administración</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">Protón Café - Panel Admin</div>
+        <button class="btn-salir" onclick="cerrarSesion()">Salir</button>
+    </header>
+
+    <main class="contenedor-cliente">
+        <div class="historial-seccion">
+            <h2>Reporte de Ventas Globales</h2>
+            <p>Total Recaudado: <strong>$<span id="recaudacionTotal">000.00</span></strong></p>
+            <p>Ventas Realizadas: <span id="cantidadVentas">00</span></p>
+        </div>
+
+        <div class="historial-seccion">
+            <h2>Agregar Nuevo Producto</h2>
+            <form id="formAgregarProducto">
+                <input type="text" id="nombreProd" placeholder="Nombre" required>
+                <input type="number" id="precioProd" placeholder="Precio" step="0.01" required>
+                <input type="number" id="stockProd" placeholder="Stock" required>
+                <input type="text" id="urlProd" placeholder="URL Imagen" required>
+                <button type="submit" class="btn-auth">Agregar Producto</button>
+            </form>
+        </div>
+
+        <div class="historial-seccion">
+            <h2>Gestión de Inventario</h2>
+            <div id="listaInventarioAdmin" class="lista-carrito"></div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

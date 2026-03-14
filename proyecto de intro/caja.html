@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Protón Café - Punto de Venta</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">Protón Café - Caja</div>
+        <div id="saludoUsuario" style="font-weight: bold;"></div>
+        <button class="btn-salir" onclick="cerrarSesion()">Salir</button>
+    </header>
+
+    <main class="contenedor-caja">
+        <div class="pos-container">
+            <div class="pos-productos">
+                <h2>Capturar Pedido</h2>
+                <div id="catalogoCaja" class="grid-productos-caja"></div>
+            </div>
+
+            <div class="pos-ticket">
+                <h2>Pedido Actual</h2>
+                <ul id="listaVenta" class="lista-carrito">
+                    <li class="carrito-vacio">Sin productos</li>
+                </ul>
+                <div class="carrito-total">
+                    <b>Total a Cobrar:</b> $<span id="totalVenta">0.00</span>
+                </div>
+                <button class="btn-auth" onclick="finalizarVentaCaja()">Emitir Recibo</button>
+                <p id="mensajeCaja" style="text-align:center; margin-top:10px; font-weight:bold;"></p>
+            </div>
+        </div>
+        <div class="historial-seccion" style="max-width: 100%; margin-top: 30px;">
+    <h2>Historial de Ventas del Día</h2>
+    <div id="listaHistorialCaja">
+        <p>No se han registrado ventas en esta sesión.</p>
+    </div>
+</div>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

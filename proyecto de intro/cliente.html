@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Protón Café - Menú</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="overlayCarrito" class="overlay" onclick="toggleCarrito()"></div>
+
+    <header class="navbar">
+        <div class="logo">Protón Café</div>
+        <div id="saludoUsuario" style="font-weight: bold;"></div>
+        
+        <div class="nav-info-grupo">
+            <div class="nav-puntos">Tus puntos: 250</div>
+            <button class="nav-carrito-boton" onclick="toggleCarrito()">
+                Carrito: <span id="contadorCarrito">0</span>
+            </button>
+        </div>
+
+        <button class="btn-salir" onclick="cerrarSesion()">Salir</button>
+    </header>
+
+    <div id="carritoDrawer" class="drawer">
+        <div class="drawer-header">
+            <h2>Tu Carrito</h2>
+            <button class="btn-close" onclick="toggleCarrito()">&times;</button>
+        </div>
+        
+        <div class="drawer-content">
+            <ul id="listaCarrito" class="lista-carrito">
+                <li class="carrito-vacio">El carrito está vacío</li>
+            </ul>
+            
+            <div class="carrito-total">
+                <b>Total:</b> $<span id="totalCarrito">0.00</span>
+            </div>
+            
+            <button class="btn-auth" onclick="procesarCompra()">Finalizar Compra</button>
+            <p id="mensajeCompra" style="text-align:center; margin-top:10px; font-weight:bold;"></p>
+        </div>
+    </div>
+
+    <main class="contenedor-cliente">
+        <h1 class="titulo-menu">Nuestro Menú</h1>
+        <div id="catalogo" class="grid-productos"></div>
+
+        <div id="seccionReseña" class="resena-contenedor" style="display:none; margin: 20px;">
+            <h3>¡Gracias por tu compra! Déjanos tu opinión</h3>
+            <textarea id="textoReseña" placeholder="¿Qué opinas?" style="width:100%; height:60px;"></textarea>
+            <select id="puntosReseña">
+                <option value="5">⭐⭐⭐⭐⭐</option>
+                <option value="4">⭐⭐⭐⭐</option>
+                <option value="3">⭐⭐⭐</option>
+                <option value="2">⭐⭐</option>
+                <option value="1">⭐</option>
+            </select>
+            <button class="btn-auth" onclick="enviarReseña()">Publicar Reseña</button>
+        </div>
+
+        <div class="historial-seccion">
+            <h2>Mi Historial de Compras</h2>
+            <div id="listaHistorial">
+                <p>Aún no has realizado compras.</p>
+            </div>
+        </div>
+
+        <div class="historial-seccion">
+            <h2>Reseñas de Clientes</h2>
+            <div id="listaReseñas">
+                <p>Aún no hay reseñas.</p>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
